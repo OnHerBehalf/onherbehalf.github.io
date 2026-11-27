@@ -29,7 +29,10 @@
       margin-inline: auto;
     }
 
-    header { padding: clamp(4rem, 12vw, 8rem) 0 4rem; }
+    header {
+      padding: clamp(4rem, 12vw, 8rem) 0 4rem;
+      text-align: center;
+    }
 
     h1, h2 {
       font-family: Georgia, serif;
@@ -49,7 +52,10 @@
     }
 
     p { max-width: 59ch; }
-    .intro { font-size: clamp(1.15rem, 3vw, 1.45rem); }
+    .intro {
+      margin-inline: auto;
+      font-size: clamp(1.15rem, 3vw, 1.45rem);
+    }
 
     section {
       border-top: 1px solid var(--divider);
@@ -81,10 +87,10 @@
       mix-blend-mode: lighten;
     }
 
-    .wordmark { width: min(100%, 38rem); }
-    .monogram { width: 6rem; margin-bottom: .75rem; }
+    .wordmark { width: min(100%, 38rem); margin-inline: auto; }
+    .monogram { width: 6rem; margin: 0 auto .75rem; }
 
-    footer { padding: 0 0 2rem; font-size: .9rem; }
+    footer { padding: 0 0 2rem; font-size: .9rem; text-align: center; }
   </style>
 </head>
 <body>
@@ -105,9 +111,16 @@
       <p>The series will follow the making of the music, from original arrangements and songs to studio sessions and recorded releases. It will also spotlight the Black women engineers and production professionals whose work shapes what audiences hear and see.</p>
     </section>
 
+    <section aria-labelledby="watch">
+      <h2 id="watch">A note from the founder</h2>
+      <p>I founded On Her Behalf to create more paid opportunities for Black women instrumentalists and to share the stories behind their work. As a violinist, arranger, and orchestrator, I know how much of the music people love is shaped by the players behind it. I want audiences to hear those musicians and get to know them.</p>
+      <p><strong>Nicole Hardin</strong> · Founder, On Her Behalf</p>
+      <a class="button" href="https://www.instagram.com/reel/DfvGaCciiXO/">Watch Nicole’s work on Instagram</a>
+    </section>
+
     <section id="partner" aria-labelledby="partnership">
       <h2 id="partnership">Partner with us</h2>
-      <p>We’re inviting partners to help fund paid opportunities for musicians and production professionals and support the documentation of the Atlanta pilot. Contact founder Nicole Hardin to request the sponsorship deck and discuss how your organization can participate.</p>
+      <p>Founding partners help bring our inaugural Atlanta performance to life by funding musician fees, rehearsals, and documentary production. Request the sponsorship deck to explore ways to partner with us.</p>
       <a class="button" href="mailto:OnHerBehalfLLC@gmail.com?subject=On%20Her%20Behalf%20Partnership">Request the sponsorship deck</a>
     </section>
   </main>
